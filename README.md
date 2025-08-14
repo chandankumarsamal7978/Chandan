@@ -1,2 +1,1 @@
-# Chandan
-My personal repository
+Hi there 🖐
